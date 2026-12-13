@@ -1,0 +1,48 @@
+import type { Metadata } from "next";
+import { ContactForm } from "@/components/ContactForm";
+import { PageHero } from "@/components/PageHero";
+import { office } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Contact The Property Project in Leederville.",
+};
+
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ about?: string | string[] }>;
+}) {
+  const params = await searchParams;
+  const about = Array.isArray(params.about) ? (params.about[0] ?? "") : (params.about ?? "");
+
+  return (
+    <>
+      <PageHero
+        kicker="Contact"
+        title="Talk with the team"
+        lede="Call, email, or leave a note."
+      />
+      <div className="page-body">
+        <div className="wrap contact-grid">
+          <aside className="office">
+            <h2>Office</h2>
+            <p>{office.street}</p>
+            <p>Mail: {office.mail}</p>
+            <p>
+              <a className="phone-line" href={office.phoneHref}>
+                {office.phone}
+              </a>
+            </p>
+            <p>
+              <a href={`mailto:${office.email}`}>{office.email}</a>
+            </p>
+            <p>{office.licence}</p>
+            <p>{office.abn}</p>
+          </aside>
+          <ContactForm key={about} about={about} />
+        </div>
+      </div>
+    </>
+  );
+}

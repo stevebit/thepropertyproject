@@ -1,0 +1,292 @@
+{
+  "homes": [
+    {
+      "address": "10/156 Labouchere Road, Como",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/10-156-labouchere-road-como-wa-8720390/",
+      "images": [
+        "/homes/labouchere-road-como/01.webp",
+        "/homes/labouchere-road-como/02.webp",
+        "/homes/labouchere-road-como/03.webp",
+        "/homes/labouchere-road-como/04.webp",
+        "/homes/labouchere-road-como/05.webp",
+        "/homes/labouchere-road-como/06.webp",
+        "/homes/labouchere-road-como/07.webp"
+      ],
+      "beds": 3,
+      "baths": 1,
+      "cars": 1,
+      "priceLabel": "UNDER OFFER - Low to Mid $800's"
+    },
+    {
+      "address": "7/216 Wanneroo Road, Yokine",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/7-216-wanneroo-road-yokine-wa-8742830/",
+      "images": [
+        "/homes/wanneroo-road-yokine/01.webp",
+        "/homes/wanneroo-road-yokine/02.webp",
+        "/homes/wanneroo-road-yokine/03.webp",
+        "/homes/wanneroo-road-yokine/04.webp",
+        "/homes/wanneroo-road-yokine/05.webp",
+        "/homes/wanneroo-road-yokine/06.webp",
+        "/homes/wanneroo-road-yokine/07.webp"
+      ],
+      "beds": 2,
+      "baths": 1,
+      "cars": 1,
+      "priceLabel": "Offers"
+    },
+    {
+      "address": "212 Holbeck Street, Doubleview",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/212-holbeck-street-doubleview-wa-8750629/",
+      "images": [
+        "/homes/holbeck-street-doubleview/01.webp",
+        "/homes/holbeck-street-doubleview/02.webp",
+        "/homes/holbeck-street-doubleview/03.webp",
+        "/homes/holbeck-street-doubleview/04.webp",
+        "/homes/holbeck-street-doubleview/05.webp",
+        "/homes/holbeck-street-doubleview/06.webp",
+        "/homes/holbeck-street-doubleview/07.webp"
+      ],
+      "beds": 5,
+      "baths": 2,
+      "cars": 3,
+      "priceLabel": "Mid Millions"
+    },
+    {
+      "address": "4 Melissa Street, Duncraig",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/4-melissa-street-duncraig-wa-8755369/",
+      "images": [
+        "/homes/4-melissa-street-duncraig/01.jpg",
+        "/homes/4-melissa-street-duncraig/02.jpg",
+        "/homes/4-melissa-street-duncraig/03.jpg",
+        "/homes/4-melissa-street-duncraig/04.jpg",
+        "/homes/4-melissa-street-duncraig/05.webp",
+        "/homes/4-melissa-street-duncraig/06.jpg",
+        "/homes/4-melissa-street-duncraig/07.jpg"
+      ],
+      "beds": 4,
+      "baths": 2,
+      "cars": 2,
+      "priceLabel": "Low Millions"
+    },
+    {
+      "address": "6 Melissa Street, Duncraig",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/6-melissa-street-duncraig-wa-8755370/",
+      "images": [
+        "/homes/6-melissa-street-duncraig/01.webp",
+        "/homes/6-melissa-street-duncraig/02.jpg",
+        "/homes/6-melissa-street-duncraig/03.webp",
+        "/homes/6-melissa-street-duncraig/04.webp",
+        "/homes/6-melissa-street-duncraig/05.jpg",
+        "/homes/6-melissa-street-duncraig/06.webp",
+        "/homes/6-melissa-street-duncraig/07.webp"
+      ],
+      "beds": 3,
+      "baths": 1,
+      "cars": 1,
+      "priceLabel": "Low Millions"
+    },
+    {
+      "address": "11 Paludosa Link, Banksia Grove",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/11-paludosa-link-banksia-grove-wa-8763450/",
+      "images": [
+        "/homes/paludosa-link-banksia-grove/01.webp",
+        "/homes/paludosa-link-banksia-grove/02.webp",
+        "/homes/paludosa-link-banksia-grove/03.webp",
+        "/homes/paludosa-link-banksia-grove/04.webp",
+        "/homes/paludosa-link-banksia-grove/05.webp",
+        "/homes/paludosa-link-banksia-grove/06.webp",
+        "/homes/paludosa-link-banksia-grove/07.webp"
+      ],
+      "beds": 3,
+      "baths": 2,
+      "cars": 2,
+      "priceLabel": "Offers"
+    },
+    {
+      "address": "1 Sholl Place, Greenwood",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/1-sholl-place-greenwood-wa-8829725/",
+      "images": [
+        "/homes/sholl-place-greenwood/01.jpg",
+        "/homes/sholl-place-greenwood/02.jpg",
+        "/homes/sholl-place-greenwood/03.jpg",
+        "/homes/sholl-place-greenwood/04.jpg",
+        "/homes/sholl-place-greenwood/05.jpg",
+        "/homes/sholl-place-greenwood/06.webp",
+        "/homes/sholl-place-greenwood/07.jpg"
+      ],
+      "beds": 4,
+      "baths": 2,
+      "cars": 3,
+      "priceLabel": "UNDER OFFER - From $1.2m"
+    },
+    {
+      "address": "3/9 Jedda Road, Balcatta WA",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/3-9-jedda-road-balcatta-wa-8829726/",
+      "images": [
+        "/homes/jedda-road-balcatta/01.webp",
+        "/homes/jedda-road-balcatta/02.webp",
+        "/homes/jedda-road-balcatta/03.webp",
+        "/homes/jedda-road-balcatta/04.webp",
+        "/homes/jedda-road-balcatta/05.webp",
+        "/homes/jedda-road-balcatta/06.webp",
+        "/homes/jedda-road-balcatta/07.webp"
+      ],
+      "beds": 3,
+      "baths": 1,
+      "cars": 1,
+      "priceLabel": "From $695K"
+    },
+    {
+      "address": "11 Tambora Bend, Madeley",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/11-tambora-bend-madeley-wa-8841648/",
+      "images": [
+        "/homes/tambora-bend-madeley/01.webp",
+        "/homes/tambora-bend-madeley/02.jpg",
+        "/homes/tambora-bend-madeley/03.jpg",
+        "/homes/tambora-bend-madeley/04.webp",
+        "/homes/tambora-bend-madeley/05.webp",
+        "/homes/tambora-bend-madeley/06.jpg",
+        "/homes/tambora-bend-madeley/07.jpg"
+      ],
+      "beds": 4,
+      "baths": 2,
+      "cars": 2,
+      "priceLabel": "Offers"
+    },
+    {
+      "address": "10 Mandarin Road, Upper Swan",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/10-mandarin-road-upper-swan-wa-8842758/",
+      "images": [
+        "/homes/mandarin-road-upper-swan/01.webp",
+        "/homes/mandarin-road-upper-swan/02.jpg",
+        "/homes/mandarin-road-upper-swan/03.jpg",
+        "/homes/mandarin-road-upper-swan/04.jpg",
+        "/homes/mandarin-road-upper-swan/05.jpg",
+        "/homes/mandarin-road-upper-swan/06.jpg",
+        "/homes/mandarin-road-upper-swan/07.jpg"
+      ],
+      "beds": 3,
+      "baths": 2,
+      "cars": 2,
+      "priceLabel": "$775,000"
+    },
+    {
+      "address": "102 Palfrey Street, Brabham",
+      "status": "sale",
+      "sourcePage": "https://thepropertyproject.com.au/102-palfrey-street-brabham-wa-8852374/",
+      "images": [
+        "/homes/palfrey-street-brabham/01.jpg",
+        "/homes/palfrey-street-brabham/02.jpg",
+        "/homes/palfrey-street-brabham/03.jpg",
+        "/homes/palfrey-street-brabham/04.webp",
+        "/homes/palfrey-street-brabham/05.webp",
+        "/homes/palfrey-street-brabham/06.webp",
+        "/homes/palfrey-street-brabham/07.webp"
+      ],
+      "beds": 4,
+      "baths": 2,
+      "cars": 2,
+      "priceLabel": "Offers"
+    },
+    {
+      "address": "16/238 Oxford Street, Leederville",
+      "status": "lease",
+      "sourcePage": "https://thepropertyproject.com.au/rental/16-238-oxford-street-leederville-wa-p_01a1e80a-f0a5-7c7c-94e8-d276d466c46a/",
+      "images": [
+        "/homes/oxford-street-leederville/01.jpg",
+        "/homes/oxford-street-leederville/02.jpg",
+        "/homes/oxford-street-leederville/03.jpg",
+        "/homes/oxford-street-leederville/04.jpg",
+        "/homes/oxford-street-leederville/05.jpg",
+        "/homes/oxford-street-leederville/06.jpg",
+        "/homes/oxford-street-leederville/07.jpg"
+      ],
+      "beds": 2,
+      "baths": 2,
+      "priceLabel": "$950 per week"
+    },
+    {
+      "address": "28b Dunedin Street, Mount Hawthorn",
+      "status": "lease",
+      "sourcePage": "https://thepropertyproject.com.au/rental/28b-dunedin-street-mount-hawthorn-wa-p_019f64d6-386f-7624-a05b-165f494e9528/",
+      "images": [
+        "/homes/dunedin-street-mount-hawthorn/01.jpg",
+        "/homes/dunedin-street-mount-hawthorn/02.jpg",
+        "/homes/dunedin-street-mount-hawthorn/03.jpg",
+        "/homes/dunedin-street-mount-hawthorn/04.jpg",
+        "/homes/dunedin-street-mount-hawthorn/05.jpg",
+        "/homes/dunedin-street-mount-hawthorn/06.jpg",
+        "/homes/dunedin-street-mount-hawthorn/07.jpg"
+      ],
+      "beds": 3,
+      "baths": 1,
+      "cars": 1,
+      "priceLabel": "$890 per week"
+    },
+    {
+      "address": "38 Bridgewater Drive, Kallaroo",
+      "status": "lease",
+      "sourcePage": "https://thepropertyproject.com.au/rental/38-bridgewater-dr-kallaroo-wa-p_01a089ec-8e5b-75ea-adab-feb42d106b49/",
+      "images": [
+        "/homes/bridgewater-drive-kallaroo/01.jpg",
+        "/homes/bridgewater-drive-kallaroo/02.jpg",
+        "/homes/bridgewater-drive-kallaroo/03.jpg",
+        "/homes/bridgewater-drive-kallaroo/04.jpg",
+        "/homes/bridgewater-drive-kallaroo/05.jpg",
+        "/homes/bridgewater-drive-kallaroo/06.jpg",
+        "/homes/bridgewater-drive-kallaroo/07.jpg"
+      ],
+      "beds": 4,
+      "baths": 2,
+      "cars": 1,
+      "priceLabel": "$920 per week"
+    },
+    {
+      "address": "19 Abba Lane, South Guildford",
+      "status": "lease",
+      "sourcePage": "https://thepropertyproject.com.au/rental/19-abba-lane-south-guildford-wa-1p0897/",
+      "images": [
+        "/homes/abba-lane-south-guildford/01.jpg"
+      ],
+      "beds": 4,
+      "baths": 2,
+      "priceLabel": "$1,000 per week",
+      "errors": [
+        {
+          "url": "https://crm-assets-production.s3.ap-southeast-2.amazonaws.com/o2pa79t9g6tduvggplyctc7997fb",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://crm-assets-production.s3.ap-southeast-2.amazonaws.com/c6pfws0njhvmvskz1jjrdh1xor25",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://crm-assets-production.s3.ap-southeast-2.amazonaws.com/7tarqek34r8ow9x0od0ph7l10lwz",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://crm-assets-production.s3.ap-southeast-2.amazonaws.com/m4ad342fwmnqsup36lhkhwgo5t4n",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://crm-assets-production.s3.ap-southeast-2.amazonaws.com/l43y9hv8oryzg1jddacov86oa6l2",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://crm-assets-production.s3.ap-southeast-2.amazonaws.com/1tmkzrgxymlikx7uua1dnfccptdr",
+          "error": "HTTP 403"
+        }
+      ]
+    }
+  ]
+}

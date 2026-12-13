@@ -12,6 +12,9 @@ export function Footer() {
           <a href={office.instagram} target="_blank" rel="noopener noreferrer">
             Instagram
           </a>
+          <a href={office.youtube} target="_blank" rel="noopener noreferrer">
+            Youtube
+          </a>
           <Link href="/privacy">Privacy</Link>
         </nav>
         <p>© 2026 The Property Project</p>

@@ -60,13 +60,13 @@ a {
   color: inherit;
 }
 
-main a:not(.btn):not(.listing-card):not(.person) {
+main a:not(.btn):not(.listing-card):not(.person):not(.success-tile):not(.share-link):not(.tab) {
   color: var(--bronze);
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
 
-main a:not(.btn):not(.listing-card):not(.person):hover {
+main a:not(.btn):not(.listing-card):not(.person):not(.success-tile):not(.share-link):not(.tab):hover {
   color: var(--brown);
 }
 
@@ -344,7 +344,7 @@ main a:not(.btn):not(.listing-card):not(.person):hover {
     position: absolute;
     top: 100%;
     left: 0;
-    min-width: 15.5rem;
+    min-width: 18rem;
     padding: 0.35rem 0;
     background: var(--white);
     border: 1px solid var(--line);
@@ -554,6 +554,7 @@ main a:not(.btn):not(.listing-card):not(.person):hover {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  text-decoration: none;
   cursor: pointer;
 }
 
@@ -1017,6 +1018,189 @@ textarea {
 
 .site-footer p {
   margin: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.report-band {
+  padding: 1.4rem 0 0.2rem;
+}
+
+.report-box {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--bronze);
+  box-shadow: var(--shadow);
+  padding: 1.35rem 1.15rem 1.45rem;
+}
+
+.report-box h2 {
+  margin: 0 auto 1rem;
+  max-width: 18em;
+  text-align: center;
+  font-size: clamp(1.45rem, 3.2vw, 2.05rem);
+}
+
+.report-kinds {
+  border: 0;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1.5rem;
+}
+
+.report-row {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.report-row .btn {
+  width: 100%;
+}
+
+.report-note p {
+  margin: 0.35rem 0;
+}
+
+.report-note p:first-child {
+  margin-top: 0;
+}
+
+.report-note p:last-child {
+  margin-bottom: 0;
+}
+
+.success-grid,
+.quotes {
+  display: grid;
+  gap: 0.85rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.success-tile {
+  display: grid;
+  place-items: center;
+  position: relative;
+  min-height: 11rem;
+  padding: 1.4rem;
+  overflow: hidden;
+  background-color: var(--brown);
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  text-align: center;
+  text-decoration: none;
+  font-family: var(--font-baskerville), Georgia, serif;
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
+}
+
+.success-tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(35, 31, 32, 0.48);
+}
+
+.success-tile span {
+  position: relative;
+  z-index: 1;
+}
+
+.success-tile:hover::before {
+  background: rgba(66, 59, 52, 0.62);
+}
+
+.quote {
+  margin: 0;
+  background: var(--white);
+  border-top: 3px solid var(--bronze);
+  padding: 1.15rem 1.1rem 1.25rem;
+}
+
+.quote p {
+  margin: 0;
+}
+
+.quote footer {
+  margin-top: 0.85rem;
+  color: var(--warm);
+  font-weight: 700;
+}
+
+.share-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.9rem;
+  margin: 0.8rem 0 0.2rem;
+}
+
+.share-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--bronze);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+
+.share-link:hover {
+  color: var(--brown);
+}
+
+.map-frame {
+  display: block;
+  width: 100%;
+  height: 280px;
+  margin-top: 0.4rem;
+  border: 1px solid var(--line);
+  background: var(--cream);
+}
+
+@media (min-width: 700px) {
+  .report-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .report-row .btn {
+    width: auto;
+    min-width: 8.5rem;
+  }
+
+  .success-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .quotes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .success-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 @media (min-width: 700px) {

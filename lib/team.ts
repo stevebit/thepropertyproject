@@ -18,7 +18,7 @@ export const team: Person[] = [
     phoneHref: "tel:+61421483939",
     email: "lee@thepropertyproject.com.au",
     photo: "https://thepropertyproject.com.au/wp-content/uploads/2026/06/lee-683x1024.jpg",
-    bio: "Lee is the Director and Licensee. Lee started the company in July 2017 with Carl, holds a triennial licence, and volunteers with Carl to help people who are disadvantaged, displaced, or homeless.",
+    bio: "Lee started The Property Project in July 2017 with her husband Carl. In the twelve years before that, she progressed through property management, helped first home buyers into the market, and lectured in the property industry.\n\nAs the company licensee and triennial licence holder, her knowledge and the way she applies it run deep. She now teaches others to do the same. Her approach to business and customer care helped her build a brand that sellers, buyers, tenants, and employees seek out.\n\nShe is passionate about the property industry and the idea that everyone should have a home. She works closely with Carl, volunteering her time through the Doorways Homeless Assistance Program to provide assistance and food to people who are disadvantaged, displaced, or homeless. Profit from the enterprise is directed to that support.\n\nHer drive comes from growing up in a family business, where she learned the work hands-on from a young age. Her energy and entrepreneurial spirit continue to shape the agency.",
   },
   {
     slug: "carl-casilli",

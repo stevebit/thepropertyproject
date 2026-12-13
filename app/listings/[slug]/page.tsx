@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ListingImage } from "@/components/ListingImage";
+import { ShareListing } from "@/components/ShareListing";
 import { availableText, getListing, listingFacts, listings, statusLabel } from "@/lib/listings";
 import { getPersonByName } from "@/lib/team";
 
@@ -70,6 +71,10 @@ export default async function ListingPage({
               </p>
             ) : null}
             <p>{listing.description}</p>
+            {listing.paragraphs?.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            <ShareListing title={listing.address} />
             <p className="page-action">
               <Link
                 className="btn btn-primary"

@@ -5,16 +5,20 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { office } from "@/lib/site";
 
+type NavLink = { href: string; label: string; external?: boolean };
+
 const sellLinks = [
   { href: "/sell", label: "Sales" },
   { href: "/sell/request-appraisal", label: "Request appraisal" },
   { href: "/sell/recently-sold", label: "Recently sold" },
 ];
 
-const leaseLinks = [
+const leaseLinks: NavLink[] = [
   { href: "/lease", label: "Leasing and management" },
   { href: "/lease/for-lease", label: "For lease" },
+  { href: "/lease/recently-leased", label: "Recently leased" },
   { href: "/lease/request-appraisal", label: "Rental appraisal" },
+  { href: office.leaseChecklist, label: "Lease preparation checklist", external: true },
 ];
 
 const aboutLinks = [
@@ -34,7 +38,7 @@ function NavGroup({
   onNavigate,
 }: {
   label: string;
-  links: { href: string; label: string }[];
+  links: NavLink[];
   pathname: string;
   onNavigate: () => void;
 }) {
@@ -54,16 +58,22 @@ function NavGroup({
     >
       <summary className={active ? "is-active" : undefined}>{label}</summary>
       <div className="nav-panel">
-        {links.map((link) => (
-          <Link
-            key={link.href}
-            href={link.href}
-            aria-current={pathname === link.href ? "page" : undefined}
-            onClick={onNavigate}
-          >
-            {link.label}
-          </Link>
-        ))}
+        {links.map((link) =>
+          link.external ? (
+            <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" onClick={onNavigate}>
+              {link.label}
+            </a>
+          ) : (
+            <Link
+              key={link.href}
+              href={link.href}
+              aria-current={pathname === link.href ? "page" : undefined}
+              onClick={onNavigate}
+            >
+              {link.label}
+            </Link>
+          ),
+        )}
       </div>
     </details>
   );

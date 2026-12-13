@@ -1,12 +1,35 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HomeListings } from "@/components/HomeListings";
+import { PropertyReportBox } from "@/components/PropertyReportBox";
 
 export const metadata: Metadata = {
   title: "Real Estate in Perth, With People at Heart",
   description:
     "The Property Project is a Perth agency built around genuine care, meaningful relationships, and the little things.",
 };
+
+const successTiles = [
+  { href: "/buy", label: "Sales", image: "/homes/jedda-road-balcatta/01.webp" },
+  { href: "/sell/recently-sold", label: "Sold", image: "/homes/palfrey-street-brabham/01.jpg" },
+  { href: "/about", label: "Property Management", image: "/homes/oxford-street-leederville/01.jpg" },
+  { href: "/lease/for-lease", label: "Rentals", image: "/homes/dunedin-street-mount-hawthorn/01.jpg" },
+];
+
+const quotes = [
+  {
+    text: "The Property Project Perth, from the very beginning, were professional, knowledgeable, and genuinely committed to helping me find the perfect property.",
+    name: "Kiran Thakur",
+  },
+  {
+    text: "The Property Project is the far best agency we have been with as renters! The whole team is fantastic, especially Kayla, who is our agent.",
+    name: "Maja Golias",
+  },
+  {
+    text: "Jess Rogers and the property project are exceptional. Go the extra mile to assist both the owner and tenants.",
+    name: "Jake Metcalfe",
+  },
+];
 
 const faqs = [
   {
@@ -23,7 +46,7 @@ const faqs = [
   },
   {
     q: "Can I get a property report online?",
-    a: "The online LeadPlus report is not connected in this demo.",
+    a: "Enter an address in the property report on this page. The live report is not connected in this demo.",
   },
   {
     q: "How do I enquire about property management?",
@@ -34,6 +57,8 @@ const faqs = [
 export default function HomePage() {
   return (
     <>
+      <PropertyReportBox />
+
       <section className="hero">
         <div className="wrap">
           <p className="kicker">THE PROPERTY PROJECT</p>
@@ -147,6 +172,24 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section" aria-labelledby="success-title">
+        <div className="wrap">
+          <h2 id="success-title">Our Success</h2>
+          <div className="success-grid">
+            {successTiles.map((tile) => (
+              <Link
+                key={tile.href}
+                className="success-tile"
+                href={tile.href}
+                style={{ backgroundImage: `url(${tile.image})` }}
+              >
+                <span>{tile.label}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section" aria-labelledby="sample-title">
         <div className="wrap">
           <h2 id="sample-title">Homes</h2>
@@ -154,6 +197,21 @@ export default function HomePage() {
             Current homes for sale and for lease. <Link href="/search">Search homes</Link>
           </p>
           <HomeListings />
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="quotes-title">
+        <div className="wrap">
+          <h2 id="quotes-title">Testimonials</h2>
+          <p className="demo-note">Short quotes from public Google reviews on the agency website.</p>
+          <div className="quotes">
+            {quotes.map((quote) => (
+              <blockquote className="quote" key={quote.name}>
+                <p>{quote.text}</p>
+                <footer>{quote.name}</footer>
+              </blockquote>
+            ))}
+          </div>
         </div>
       </section>
     </>

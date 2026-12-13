@@ -15,6 +15,8 @@ export type Listing = {
   status: ListingStatus;
   headline: string;
   description: string;
+  /** Longer public-page summary. Shown on the listing page only. */
+  paragraphs?: string[];
   image?: string;
   /** Local gallery. The first path is also `image`. Sold homes stay without these. */
   images?: string[];
@@ -37,6 +39,12 @@ const sourceListings: Listing[] = [
     headline: "Tucked away and beautifully presented",
     description:
       "A quiet three-bedroom home in Balcatta, tucked away and ready for its next owner. There are no strata fees.",
+    paragraphs: [
+      "Tucked away at the rear of a quiet, well-maintained complex, this three-bedroom villa is private, light, and more spacious than it first looks. There are no strata fees.",
+      "The home is freshly painted, with a renovated bathroom, two separate living areas, and a private outdoor retreat. The open-plan kitchen, dining, and family area is the heart of the home. The kitchen has a four-burner gas cooktop and a generous pantry. A large split-system air conditioner serves the main living area.",
+      "All three bedrooms have built-in robes. A separate toilet and a laundry with its own drying area cover the everyday practicalities. Outside, a paved courtyard with shade sails and easy-care garden beds gives outdoor space without a large backyard.",
+      "A remote-controlled garage, room to park more cars, a lockable storeroom, and security screens sit with the privacy of a rear position. Balcatta shops, cafes, schools, and the Mitchell Freeway are close. To book an inspection, call Carl Casilli on 0403 009 814.",
+    ],
     image: "/homes/jedda-road-balcatta/01.webp",
   },
   {
@@ -209,6 +217,12 @@ const sourceListings: Listing[] = [
     headline: "An apartment on Oxford Street",
     description:
       "A two-bedroom apartment in Leederville, available now. Contact Sandy Burke to arrange a time to view it.",
+    paragraphs: [
+      "No expense has been spared on this two-bedroom, two-bathroom apartment, with Leederville’s culture, dining, and entertainment on the doorstep.",
+      "Lake Monger is the local park for a walk or a run. Beatty Park, Loftus Recreation Centre, and a yoga studio are close. The complex includes a swimming pool, a guest lounge, two secure car bays, and a storage unit.",
+      "The apartment has a spacious rear courtyard, open-plan living and dining, and a kitchen with ILVE appliances, a built-in fridge, a wine fridge, and a dishwasher. The master bedroom has a walk-through wardrobe and an ensuite. The second bedroom is separate, with built-in robes and a bathroom beside it.",
+      "There is a separate laundry and extra storage. Only small pets will be considered on application. Contact Sandy Burke on 0405 416 857.",
+    ],
     image: "/homes/oxford-street-leederville/01.jpg",
     propertyType: "Apartment",
     available: "4 December 2026",

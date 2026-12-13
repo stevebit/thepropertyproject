@@ -48,11 +48,11 @@ export function ReportForm() {
       <p className="report-note" role="status">
         {noted ? (
           <>
-            This demo cannot prepare a report for {address.trim()}. Reports connect in a later release. Call{" "}
+            This demo cannot prepare a report for {address.trim()}. The live report is not connected. Call{" "}
             <a href={office.phoneHref}>{office.phone}</a> if you need the team today.
           </>
         ) : (
-          "Reports connect in a later release. This form does not send a request."
+          "The live report is not connected in this demo. This form does not send a request."
         )}
       </p>
     </form>

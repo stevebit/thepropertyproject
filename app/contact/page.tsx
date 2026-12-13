@@ -39,6 +39,21 @@ export default async function ContactPage({
             </p>
             <p>{office.licence}</p>
             <p>{office.abn}</p>
+            <p>
+              <a
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(office.street)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in Maps
+              </a>
+            </p>
+            <iframe
+              className="map-frame"
+              title="Map of 34a/285 Vincent Street, Leederville WA 6007"
+              src={office.mapEmbed}
+              loading="lazy"
+            />
           </aside>
           <ContactForm key={about} about={about} />
         </div>

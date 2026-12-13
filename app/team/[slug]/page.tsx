@@ -45,7 +45,9 @@ export default async function TeamMemberPage({
             <p className="break">
               <a href={`mailto:${person.email}`}>{person.email}</a>
             </p>
-            <p>{person.bio}</p>
+            {person.bio.split(/\n\n+/).map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
             <p>
               <Link href="/team">All of the team</Link>
             </p>

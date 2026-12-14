@@ -44,8 +44,13 @@ export default async function ListingPage({
   return (
     <div className="page-body">
       <div className="wrap">
+        <p className="breadcrumb-back">
+          <Link className="editorial-link" href={back.href}>
+            <span aria-hidden="true">←</span> {back.label}
+          </Link>
+        </p>
         <div className="listing-layout">
-          <div className="photo photo-main">
+          <div className="photo photo-main reveal-on-load">
             <ListingImage
               src={lead}
               alt={listing.address}
@@ -54,14 +59,17 @@ export default async function ListingPage({
             />
           </div>
           <div className="listing-facts">
+            <div className="reveal-on-load reveal-delay">
+            <p className="kicker">{statusLabel(listing.status)}</p>
             <h1>{listing.address}</h1>
             <p className="price">{listing.priceLabel}</p>
-            <p className="plain">{listingFacts(listing)}</p>
-            {listing.propertyType ? <p className="plain">{listing.propertyType}</p> : null}
-            <p className="plain">{statusLabel(listing.status)}</p>
-            {when ? <p className="plain">{when}</p> : null}
+            <ul className="facts" aria-label="Property facts">
+              <li>{listingFacts(listing)}</li>
+              {listing.propertyType ? <li>{listing.propertyType}</li> : null}
+              {when ? <li>{when}</li> : null}
+            </ul>
             {listing.contact ? (
-              <p className="plain">
+              <p className="plain listing-agent">
                 Contact{" "}
                 {contactPerson ? (
                   <Link href={`/team/${contactPerson.slug}`}>{listing.contact}</Link>
@@ -70,10 +78,12 @@ export default async function ListingPage({
                 )}
               </p>
             ) : null}
-            <p>{listing.description}</p>
-            {listing.paragraphs?.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
+            <div className="listing-copy">
+              <p>{listing.description}</p>
+              {listing.paragraphs?.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
             <ShareListing title={listing.address} />
             <p className="page-action">
               <Link
@@ -83,9 +93,7 @@ export default async function ListingPage({
                 Ask about this home
               </Link>
             </p>
-            <p>
-              <Link href={back.href}>{back.label}</Link>
-            </p>
+            </div>
           </div>
           {rest.length > 0 ? (
             <div className="photo-rest">

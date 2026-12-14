@@ -11,11 +11,13 @@ export default function StrataPostPage() {
   return (
     <article className="page-body">
       <div className="wrap prose">
-        <p className="kicker">Blog</p>
-        <h1>{strataPost.title}</h1>
-        <p className="muted">
-          <time dateTime={strataPost.dateTime}>{strataPost.date}</time>
-        </p>
+        <header className="reveal-on-load">
+          <p className="kicker">Blog</p>
+          <h1>{strataPost.title}</h1>
+          <p className="muted">
+            <time dateTime={strataPost.dateTime}>{strataPost.date}</time>
+          </p>
+        </header>
         <p>
           A strata manager and a property manager do different work. People often meet both when a home is
           in a strata building.

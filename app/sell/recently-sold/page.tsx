@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ListingCard } from "@/components/ListingCard";
 import { PageHero } from "@/components/PageHero";
+import { RevealGrid } from "@/components/Reveal";
 import { listingsByStatus } from "@/lib/listings";
 
 export const metadata: Metadata = {
@@ -20,11 +21,11 @@ export default function RecentlySoldPage() {
       />
       <div className="page-body">
         <div className="wrap">
-          <div className="cards cards-3">
+          <RevealGrid className="cards cards-3" preset="cards">
             {homes.map((listing) => (
               <ListingCard key={listing.slug} listing={listing} />
             ))}
-          </div>
+          </RevealGrid>
         </div>
       </div>
     </>

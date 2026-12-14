@@ -32,7 +32,7 @@ export default async function TeamMemberPage({
     <div className="page-body">
       <div className="wrap">
         <p className="kicker">Team</p>
-        <div className="detail" style={{ marginTop: "1rem" }}>
+        <div className="detail reveal-on-load" style={{ marginTop: "1rem" }}>
           <div className="portrait" style={{ maxWidth: "28rem" }}>
             <PersonPhoto name={person.name} src={person.photo} />
           </div>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
 import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
 import { office } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default async function ContactPage({
       />
       <div className="page-body">
         <div className="wrap contact-grid">
+          <Reveal>
           <aside className="office">
             <h2>Office</h2>
             <p>{office.street}</p>
@@ -55,7 +57,10 @@ export default async function ContactPage({
               loading="lazy"
             />
           </aside>
-          <ContactForm key={about} about={about} />
+          </Reveal>
+          <Reveal delay={70}>
+            <ContactForm key={about} about={about} />
+          </Reveal>
         </div>
       </div>
     </>

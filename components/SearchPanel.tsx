@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { ListingCard } from "@/components/ListingCard";
+import { RevealGrid } from "@/components/Reveal";
 import { filterListings, listings, type ListingStatus } from "@/lib/listings";
 
 export function SearchPanel() {
@@ -106,11 +107,11 @@ export function SearchPanel() {
           </button>
         </div>
       ) : (
-        <div className="cards">
+        <RevealGrid className="cards" preset="cards">
           {results.map((listing) => (
             <ListingCard key={listing.slug} listing={listing} />
           ))}
-        </div>
+        </RevealGrid>
       )}
     </div>
   );

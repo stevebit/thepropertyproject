@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ListingImage } from "@/components/ListingImage";
 import { PageHero } from "@/components/PageHero";
+import { RevealGrid } from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "Recently leased",
@@ -44,7 +45,7 @@ export default function RecentlyLeasedPage() {
       />
       <div className="page-body">
         <div className="wrap">
-          <div className="cards cards-3">
+          <RevealGrid className="cards cards-3" preset="cards">
             {homes.map((home) => (
               <article className="listing-card" key={home.address}>
                 <div className="photo">
@@ -57,7 +58,7 @@ export default function RecentlyLeasedPage() {
                 </div>
               </article>
             ))}
-          </div>
+          </RevealGrid>
         </div>
       </div>
     </>

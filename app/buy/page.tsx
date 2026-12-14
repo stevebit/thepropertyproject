@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ListingCard } from "@/components/ListingCard";
 import { PageHero } from "@/components/PageHero";
+import { RevealGrid } from "@/components/Reveal";
 import { listingsByStatus } from "@/lib/listings";
 
 export const metadata: Metadata = {
@@ -26,11 +27,11 @@ export default function BuyPage() {
               Search homes
             </Link>
           </p>
-          <div className="cards">
+          <RevealGrid className="cards" preset="cards">
             {homes.map((listing) => (
               <ListingCard key={listing.slug} listing={listing} />
             ))}
-          </div>
+          </RevealGrid>
         </div>
       </div>
     </>

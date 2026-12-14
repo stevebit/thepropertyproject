@@ -1,18 +1,24 @@
+import { Reveal } from "@/components/Reveal";
+
 export function PropertyReportBox() {
   return (
     <section className="report-band" aria-labelledby="report-title">
       <div className="wrap">
+        <Reveal>
         <form className="report-box" action="/report" method="get">
-          <h2 id="report-title">Access your instant complimentary Property Report</h2>
+          <div className="report-head">
+            <p className="kicker">Complimentary estimate</p>
+            <h2 id="report-title">Access your instant complimentary Property Report</h2>
+          </div>
           <fieldset className="report-kinds">
             <legend className="sr-only">Report type</legend>
-            <label className="check">
+            <label className="report-pill">
               <input type="radio" name="kind" value="sales" defaultChecked />
-              Sales report
+              <span>Sales report</span>
             </label>
-            <label className="check">
+            <label className="report-pill">
               <input type="radio" name="kind" value="rental" />
-              Rental report
+              <span>Rental report</span>
             </label>
           </fieldset>
           <div className="report-row">
@@ -22,7 +28,7 @@ export function PropertyReportBox() {
             <input
               id="home-report-address"
               name="address"
-              placeholder="Enter property address"
+              placeholder="Enter a Perth property address..."
               autoComplete="street-address"
               required
             />
@@ -31,6 +37,7 @@ export function PropertyReportBox() {
             </button>
           </div>
         </form>
+        </Reveal>
       </div>
     </section>
   );
